@@ -42,6 +42,30 @@
             box-sizing: border-box;
         }
 
+        /* Botão do Portfólio (Estilizado para Desktop e Mobile) */
+        .portfolio-link-btn {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 9px 18px;
+            font-family: var(--font-title);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #1a1a1a;
+            background: linear-gradient(to bottom, #fde4a9 0%, #d89f3c 50%, #9e6d1f 100%);
+            border: 1px solid var(--accent-gold-bright);
+            border-radius: 6px;
+            box-shadow: 0 4px 15px rgba(243, 169, 83, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .portfolio-link-btn:hover {
+            transform: scale(1.04);
+            box-shadow: 0 6px 22px rgba(243, 169, 83, 0.65);
+        }
+
         /* =========================================================
            1. ESTILOS EXCLUSIVOS DO DESKTOP (TELAS GRANDES > 768px)
            ========================================================= */
@@ -664,6 +688,7 @@
                 font-size: 0.72rem;
                 cursor: pointer;
                 font-family: var(--font-mobile);
+                text-decoration: none;
             }
 
             .mobile-action-item span.icon {
@@ -874,6 +899,9 @@
                         <h3 class="pix-title">APOIE A ÓPERA ROCK</h3>
                         <img src="recursos/QrcodeAlexPontes.jpeg" alt="QR Code PIX" class="pix-qrcode">
                         <div class="pix-name">Alexsandro Z Pontes</div>
+                        <a href="https://alexcorvete.github.io/Portf-lio/" target="_blank" rel="noopener noreferrer" class="portfolio-link-btn">
+                            Mais Obras no Portfólio
+                        </a>
                     </div>
 
                     <div class="lyrics-box">
@@ -944,6 +972,10 @@
                         <span class="icon">⚡</span>
                         <span>Apoiar</span>
                     </button>
+                    <a class="mobile-action-item" href="https://alexcorvete.github.io/Portf-lio/" target="_blank" rel="noopener noreferrer">
+                        <span class="icon">🏛️</span>
+                        <span>Portfólio</span>
+                    </a>
                 </footer>
             </section>
         </main>
@@ -1162,6 +1194,9 @@
                         <p style="color: rgba(255,255,255,0.7); font-size: 0.85rem; max-width: 280px; line-height: 1.5;">
                             Seu apoio ajuda a viabilizar novas composições e produções musicais épicas!
                         </p>
+                        <a href="https://alexcorvete.github.io/Portf-lio/" target="_blank" rel="noopener noreferrer" class="portfolio-link-btn">
+                            Ver Portfólio Completo
+                        </a>
                     </div>
                 `;
             }
